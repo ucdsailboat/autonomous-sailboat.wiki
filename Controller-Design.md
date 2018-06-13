@@ -7,3 +7,8 @@ In waypoint tracking, locations that are approximately 20 meters away from each 
 The goal of the autonomous wind optimization mode is to maximize the boat speed with the purpose of harvesting wind energy in a specific area. After specifying a preset origin and specified radius, the boat will travel in a “bowtie” path, going 45 degrees against the wind, 0 degrees with the wind, -45 degrees against the wind, and, finally, 0 degrees with the wind to complete one circuit.
 
 ## Waypoint Tracking
+Below is an image of the waypoints specified. This is a map of Lake Spafford, located in Davis, CA. 
+![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/waypoints.PNG)
+
+Below is our waypoint tracking diagram
+![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/waypoint%20tracking.PNG)
