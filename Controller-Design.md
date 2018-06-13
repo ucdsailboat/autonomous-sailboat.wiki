@@ -12,3 +12,10 @@ Below is an image of the waypoints specified. This is a map of Lake Spafford, lo
 
 Below is our waypoint tracking diagram
 ![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/waypoint%20tracking.PNG)
+
+## Wind Optimization
+This figure depicts the proposed path that the sailboat will travel
+![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/WOphoto.PNG)
+
+The control flow diagram is depicted below
+![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/WO.PNG)
