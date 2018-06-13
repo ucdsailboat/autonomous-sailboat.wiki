@@ -1,6 +1,6 @@
 # Control System Overview 
 
-The sailboat has two main modes of operation: Manual Mode and Autonomous Mode. Within autonomous mode, two different modes are implemented, which are waypoint tracking mode and wind optimization mode. To demonstrate the autonomous capability of the sailboat, waypoint tracking is chosen. To have the sailboat operate at maximum speed for harvesting the wind energy most efficiently, a wind optimization mode is developed.
+The sailboat has two main modes of operation: Manual Mode and Autonomous Mode. Within autonomous mode, two different modes are implemented, which are waypoint tracking and wind optimization mode. To demonstrate the autonomous capability of the sailboat, waypoint tracking is chosen. To have the sailboat harvest the wind energy most efficiently, a wind optimization mode is developed.
 
 In waypoint tracking, locations that are approximately 20 meters away from each other are pre-determined visually on Google Earth Pro. Locations are chosen in such a way that the sailboat will loop over and over again after hitting all the waypoints.
 
