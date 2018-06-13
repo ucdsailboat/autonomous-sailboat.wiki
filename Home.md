@@ -1,4 +1,4 @@
-![](file:///C:/Users/jorda/Desktop/sailboat.PNG)
+![](https://i.pinimg.com/originals/72/30/15/72301576f149ca25c74916de2ae82ac7.jpg)
 
 Welcome to the UC Davis Robotic Sailboat Team github page! We are a team of 5 senior mechanical engineering students at UC Davis. For our senior capstone project, we developed an autonomous small-scaled sailboat in hopes to one day create a running fleet of full-scaled autonomous sailboats to harvest the untapped wind energy over international waters. 
 
