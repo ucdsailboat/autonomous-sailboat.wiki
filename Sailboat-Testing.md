@@ -1,1 +1,1 @@
-vv
+Tests were performed at Lake Spafford, Sacramento Aquatic Center, and Lake Chabot. For testing a physical prototype, it's important to have all vulnerable components waterproofed (marine silicone, duct tape, etc.) and to go on a day with decent wind speeds (between 4-12mph avg). 
