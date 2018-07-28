@@ -38,5 +38,5 @@
 |              |                                                                                                |
 |              |                                                                                                |
 
-Hardware Diagram 
+**Hardware Diagram** 
 ![](https://github.com/ucdsailboat/autonomous-sailboat/blob/master/Photos/fritzing%20sailboat.PNG)
